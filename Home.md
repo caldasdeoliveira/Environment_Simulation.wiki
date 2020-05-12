@@ -7,7 +7,7 @@ This is a project done for fun in our free time that seeks to simulate how anima
 ## Components
 
 * [[Map]]
-* [Animals](https://github.com/caldasdeoliveira/Environment_Simulation/wiki/Animals)
+* [[Animals]]
 
 ## Flow
 
